@@ -48,6 +48,9 @@ cp "$ROOT/platforms/bananaos/tile/Direct Link.sh" "$STAGE/Direct Link.sh"
 # the Apps shelf's picture (tile.sh puts it in store/tiles/media/box)
 cp "$ROOT/assets/brand/tile.png" "$APP/tile.png"
 cp "$ROOT/INSTALL.txt" "$STAGE/INSTALL.txt"
+# The licence texts travel inside the installed app: the NOTICE's permission to
+# redistribute a release requires them to stay with the package.
+cp "$ROOT/LICENSE" "$ROOT/NOTICE" "$APP/"
 chmod 755 "$APP/ui/direct-link" "$APP/wifi-link" "$APP/wifi-guard.sh" "$APP/host.sh" "$APP/join.sh" "$APP/down.sh" \
     "$APP/status.sh" "$APP/tile.sh" "$APP/uninstall.sh" "$APP/update.py" "$APP/can-update.sh" \
     "$STAGE/Direct Link.sh"
